@@ -3,7 +3,10 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  url: 'https://api.themoviedb.org/3',
+  apiKey: 'c616c66c927be70ba6630e76eeccd4d1',
+  imgPath: 'https://image.tmdb.org/t/p'
 };
 
 /*

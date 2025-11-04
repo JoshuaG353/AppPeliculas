@@ -1,0 +1,33 @@
+
+
+  .mySwiper {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  swiper-slide {
+    width: auto !important;   /* ancho del slide = ancho de la card */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  ion-card {
+    margin: 0;
+    padding: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+  }
+
+  ion-card img {
+    display: block;
+    width: auto;
+    height: 160px; /*  */
+    border-radius: 10px;
+    object-fit: cover; /* mantiene proporción sin deformar */
+  }
